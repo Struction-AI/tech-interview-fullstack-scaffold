@@ -1,3 +1,6 @@
+import { agentRouter } from "~/server/api/routers/agent";
+import { canvasRouter } from "~/server/api/routers/canvas";
+import { conversationsRouter } from "~/server/api/routers/conversations";
 import { postRouter } from "~/server/api/routers/post";
 import { createCallerFactory, createTRPCRouter } from "~/server/api/trpc";
 
@@ -8,6 +11,9 @@ import { createCallerFactory, createTRPCRouter } from "~/server/api/trpc";
  */
 export const appRouter = createTRPCRouter({
   post: postRouter,
+  canvas: canvasRouter,
+  conversations: conversationsRouter,
+  agent: agentRouter,
 });
 
 // export type definition of API
